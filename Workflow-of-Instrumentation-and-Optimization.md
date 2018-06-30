@@ -27,3 +27,26 @@ Any method that is being recompiled by the optimizing compiler ... is represente
 
 This class enables to iterate through all instructions of this method, and insert certain new instructions at specific locations. This is where Kenan's code inserts <b>startProfile</b> and <b>endProfile</b> methods. 
 
+<h3>Code Except/Example</h3>
+
+<code>
+NormalMethod startProfileMtd = Entrypoints.startProfile;
+                        NormalMethod endProfileMtd = Entrypoints.endProfile;
+
+                        Instruction start;
+                        StringConstantOperand clsName = new StringConstantOperand(
+                                        cls.toString(), Offset.fromIntSignExtend(cls
+                                                        .getDescriptor().getStringLiteralOffset()));
+
+
+
+                        start = Call
+                                        .create1(CALL, null,
+                                                        IRTools.AC(startProfileMtd.getOffset()),
+                                                        MethodOperand.STATIC(startProfileMtd), clsName,
+                                                        new IntConstantOperand(method.methodID));
+
+                        start.position = ir.firstInstructionInCodeOrder().position;
+                        start.bcIndex = RUNTIME_SERVICES_BCI;
+</code>
+
