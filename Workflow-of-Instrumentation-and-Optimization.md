@@ -8,7 +8,8 @@ Quick Definitions:
 
 <h3>Optimization/Instrumentation Workflow</h3>
 
-Compiled code into a sequence of transformations as below 
+Bytes Codes goes through the following steps to produce a final machine-code
+
 <ul>
 <li> Byte-codes is transformed into HIR </li>
 <li> HIR Optimizations using SSA form </li>
