@@ -16,7 +16,10 @@ Compiled code into a sequence of transformations as below
 <li> Instrumentation is added during the transformation process from HIR into LIR</li>
 <li> Transforming LIR to MIR </li>
 <li> Optimizing MIR code</li>
-<li></li>
 </ul>
+
+Part of JikesRVM source code that performs the transformation is the class 
+<a href="https://github.com/JikesRVM/JikesRVM/blob/master/rvm/src/org/jikesrvm/compilers/opt/hir2lir/ExpandRuntimeServices.java">ExpandRuntimeServices.java</a>
+
 
 
