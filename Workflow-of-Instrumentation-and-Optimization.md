@@ -22,5 +22,8 @@ Java byte-code goes through the following steps to produce a final machine-code
 Part of JikesRVM source code that performs the transformation is the class 
 <a href="https://github.com/JikesRVM/JikesRVM/blob/master/rvm/src/org/jikesrvm/compilers/opt/hir2lir/ExpandRuntimeServices.java">ExpandRuntimeServices.java</a>
 
+<h3>Instrumenting Methods</h3>
+Any method that is being recompiled by the optimizing compiler ... is represented by the <a href="https://github.com/JikesRVM/JikesRVM/blob/master/rvm/src/org/jikesrvm/compilers/opt/ir/IR.java">org.jikesrvm.compilers.opt.ir.IR </a>.
 
+This class enables to iterate through all instructions of this method, and insert certain new instructions at specific locations. This is where Kenan's code inserts <b>startProfile</b> and <b>endProfile</b> methods. 
 
