@@ -30,8 +30,7 @@ This class enables to iterate through all instructions of this method, and inser
 <h3>Code Except/Example</h3>
 
 <code>
-NormalMethod startProfileMtd = Entrypoints.startProfile;
-                        NormalMethod endProfileMtd = Entrypoints.endProfile;
+
 
                         Instruction start;
                         StringConstantOperand clsName = new StringConstantOperand(
