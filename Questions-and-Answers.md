@@ -6,4 +6,17 @@ Quick Definitions:
     <li>LIR: Lower Intermediate Representation</li>
 </ul>
 
+<h3>Optimization/Instrumentation Workflow</h3>
+
+Compiled code into a sequence of transformations as below 
+<ul>
+<li> Byte-codes is transformed into HIR </li>
+<li> HIR Optimizations using SSA form </li>
+<li> Transforming HIR into LIR</li>
+<li> Instrumentation is added during the transformation process from HIR into LIR</li>
+<li> Tranforming LIR to MIR/li>
+<li></li>
+<li></li>
+</ul>
+
 
