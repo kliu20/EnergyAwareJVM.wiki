@@ -1,3 +1,3 @@
 <h1> EnergyAwareJVM </h1>
 
-<a href="#"> Questions and Answers </a>
+<a href="#"> Workflow of Optimization and Compilation </a>
