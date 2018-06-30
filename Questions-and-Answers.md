@@ -14,8 +14,8 @@ Compiled code into a sequence of transformations as below
 <li> HIR Optimizations using SSA form </li>
 <li> Transforming HIR into LIR</li>
 <li> Instrumentation is added during the transformation process from HIR into LIR</li>
-<li> Tranforming LIR to MIR/li>
-<li></li>
+<li> Transforming LIR to MIR </li>
+<li> Optimizing MIR code</li>
 <li></li>
 </ul>
 
