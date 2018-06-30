@@ -1,6 +1,6 @@
 <h2> Instrumentation and Optimization Workflow </h2>
 
-Quick Definitions:
+<h3>Quick Definitions:</h3>
 <ul>
     <li>HIR: Higher Intermediate Representation</li>
     <li>LIR: Lower Intermediate Representation</li>
