@@ -1,6 +1,6 @@
 <h2> Questions and Answers </h2>
 
-The central classes to the implementation instrumentation in Jikes are 
+The central classes to the implementation of instrumentation in Jikes are 
 
 <ul>
    <li>org.jikesrvm.energy.Service</li>
