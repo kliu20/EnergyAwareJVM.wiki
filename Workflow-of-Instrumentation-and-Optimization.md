@@ -8,7 +8,7 @@ Quick Definitions:
 
 <h3>Optimization/Instrumentation Workflow</h3>
 
-Bytes Codes goes through the following steps to produce a final machine-code
+Java byte-code goes through the following steps to produce a final machine-code
 
 <ul>
 <li> Byte-codes is transformed into HIR </li>
